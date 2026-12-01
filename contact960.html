@@ -40,38 +40,92 @@
             on a project, or simply have a question?
             I'd love to hear from you.
         </p>
+		
+		<div class="contact-form">
 
-        <div class="contact-info">
+    <form 
+		  class="inquiry-form" 
+		  action="mailto:tafeamaliik1@my.smccd.edu"
+          method="POST" enctype="text/plain">
+ 	 <h3>Photography Inquiries</h3>
 
-            <article class="contact-card">
-                <h3>Email Me</h3>
-                <p>
-                    Have a project in mind?
-                    Reach out to discuss your ideas
-                    and photography needs.
-                </p>
+    <p>Tell me a little about your upcoming project.</p>
+        
+		<label for="name">Full Name *</label>
+        <input type="text" id="name" name="name" required>
 
-                <a href="mailto:ktafeamalii15@gmail.com"
-                   class="contact-link">
-                    Send an Email
-                </a>
-            </article>
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" name="email" required>
 
-            <article class="contact-card">
-                <h3>Follow My Work</h3>
-                <p>
-                    Explore more of my photography,
-                    recent projects, and creative work
-                    through my online portfolio.
-                </p>
+        <label for="service">Photography Service *</label>
+        <select id="service" name="service" required>
+            <option value="">Select a service</option>
+            <option value="Portrait">Portrait Photography</option>
+            <option value="Studio">Studio Photography</option>
+            <option value="Sports">Sports Photography</option>
+            <option value="Engagement">Engagement Photography</option>
+            <option value="Event">Event Photography</option>
+            <option value="Other">Other</option>
+        </select>
 
-             	  <a href="photos960.html" class="contact-link">
-  				  View Portfolio
-				</a>
+        <fieldset>
+            <legend>Preferred Location</legend>
+
+            <label>
+                <input type="radio" name="location" value="Studio">
+                Studio
+            </label>
+
+            <label>
+                <input type="radio" name="location" value="Outdoor">
+                Outdoor
+            </label>
+
+            <label>
+                <input type="radio" name="location" value="Undecided">
+                Undecided
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional Interests</legend>
+
+            <label>
+                <input type="checkbox" name="extras" value="Additional Photos">
+                Additional Edited Photos
+            </label>
+
+            <label>
+                <input type="checkbox" name="extras" value="Creative Direction">
+                Creative Direction
+            </label>
+
+            <label>
+                <input type="checkbox" name="extras" value="Multiple Locations">
+                Multiple Locations
+            </label>
+        </fieldset>
+
+        <label for="message">Project Details *</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Submit Inquiry</button>
+
+    </form>
+			
+			<div class="contact-bottom">
 				
-            </article>
+				<p>
+				Prefer to reach out directly?
+				<a href="mailto:ktafeamalii15@gmail.com">Email Me</a></p>
+				
+   			 <a href="photos960.html" class="contact-link">
+        &larr; Back to Portfolio
+    		</a>
+				
+			</div>
 
-        </div>
+</div>
     </section>
 </main>
 

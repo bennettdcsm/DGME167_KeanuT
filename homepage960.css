@@ -408,32 +408,6 @@ main {
     margin-bottom: 40px;
 }
 
-/* Contact Information Layout */
-.contact-info {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
-}
-
-.contact-card {
-    display: flex;
-    flex-direction: column;
-    padding: 30px;
-    border: 1px solid #b7c4aa;
-    border-radius: 8px;
-}
-
-.contact-card h3 {
-    font-size: 26px;
-    margin-top: 0;
-}
-
-.contact-card p {
-    font-size: 17px;
-    line-height: 1.7;
-    margin-bottom: 30px;
-}
-
 /* Contact Buttons */
 .contact-link {
     display: inline-block;
@@ -533,13 +507,6 @@ main {
     }
 }
 
-/* Mobile Contact Cards */
-@media (max-width: 700px) {
-    .contact-info {
-        grid-template-columns: 1fr;
-    }
-}
-
 /* Mobile Services Cards */
 @media (max-width: 700px) {
     .services-grid {
@@ -576,4 +543,109 @@ main {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 10px;
     }
+}
+
+/* Photography Inquiry Form */
+
+.inquiry-form {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.inquiry-form label {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.inquiry-form input[type="text"],
+.inquiry-form input[type="email"],
+.inquiry-form select,
+.inquiry-form textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #ffffff;
+    color: #222222;
+    border: 1px solid #a3ad9b;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.inquiry-form fieldset {
+    border: 1px solid #a3ad9b;
+    border-radius: 6px;
+    padding: 15px;
+    margin: 5px 0;
+}
+
+.inquiry-form legend {
+    padding: 0 8px;
+}
+
+.inquiry-form fieldset label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.inquiry-form textarea {
+    resize: vertical;
+}
+
+.inquiry-form button {
+    background-color: #a3ad9b;
+    color: #222222;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.inquiry-form button:hover {
+    background-color: #bac4b2;
+}
+
+/* Mobile Inquiry Form */
+
+@media (max-width: 600px) {
+    .inquiry-form {
+        padding: 20px;
+        margin: 20px auto;
+    }
+}
+/* Inquiry Form Dropdown */
+.inquiry-form select {
+    min-height: 44px;
+    padding: 12px;
+    cursor: pointer;
+}
+
+/* Contact Bottom Navigation */
+.contact-bottom {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+/* Direct Email Option */
+.contact-bottom p {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.contact-bottom p a {
+    color: #b7c4aa;
+    text-decoration: underline;
+}
+
+.contact-bottom p a:hover {
+    color: #dce5d3;
 }
