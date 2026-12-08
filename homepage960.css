@@ -649,3 +649,77 @@ main {
 .contact-bottom p a:hover {
     color: #dce5d3;
 }
+
+/* Expandable Photo Gallery */
+.portrait-grid img {
+    cursor: zoom-in;
+}
+
+/* Lightbox Background */
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.95);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+/* Expanded Photograph */
+.lightbox-image {
+    max-width: 85vw;
+    max-height: 85vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Lightbox Controls */
+.lightbox button {
+    position: absolute;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+    padding: 12px;
+    z-index: 10000;
+}
+
+.lightbox-close {
+    top: 15px;
+    right: 20px;
+}
+
+.lightbox-prev {
+    left: 20px;
+}
+
+.lightbox-next {
+    right: 20px;
+}
+
+/* Mobile Lightbox */
+@media (max-width: 600px) {
+    .lightbox-image {
+        max-width: 90vw;
+        max-height: 80vh;
+    }
+
+    .lightbox-prev {
+        left: 5px;
+    }
+
+    .lightbox-next {
+        right: 5px;
+    }
+
+    .lightbox button {
+        font-size: 24px;
+    }
+}
